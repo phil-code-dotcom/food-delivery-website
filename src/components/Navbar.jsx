@@ -7,7 +7,8 @@ import navCart from "../assets/nav-cart-mobile.svg";
 import navLocation from "../assets/nav-location.svg";
 
 export default function NavBar() {
-    return(
+    const links = ["Browse Menu", "Special Offers", "Restaurants", "Track Order"]
+    return (
         <>
 
             <nav className="hidden lg:flex justify-between items-center py-7">
@@ -18,10 +19,11 @@ export default function NavBar() {
                     <Button variant="orangeBg" value={"Home"} />
 
                     <ul className="flex items-center gap-13">
-                        <Button value={"Browse Menu"} />
-                        <Button value={"Special Offers"} />
-                        <Button value={"Restaurants"} />
-                        <Button value={"Track Order"} />
+                        {links.map((link) => (
+                            <li key={link}>
+                                <Button value={link} />
+                            </li>
+                        ))}
                     </ul>
 
                     <Button variant={"withPic"} value={"Login/Signup"} icon={profile} />
@@ -32,25 +34,25 @@ export default function NavBar() {
 
             <section className="block lg:hidden">
                 <nav className="flex justify-between py-2">
-                    <img src={logo} alt={logo} className="w-[154px]"/>
-                    <img src={hamburger} alt={hamburger} className="w-[65px]"/>
+                    <img src={logo} alt={logo} className="w-[154px]" />
+                    <img src={hamburger} alt={hamburger} className="w-[65px]" />
                 </nav>
 
-                <div className="flex -mx-5">
+                <div className="flex -mx-4">
 
                     <div className="flex items-center justify-center py-3.5 gap-3 bg-[#FC8A06] w-full">
-                        <img src={profileIcon} alt={profileIcon} className="w-[44px] rounded-full"/>
+                        <img src={profileIcon} alt={profileIcon} className="w-[44px] rounded-full" />
                         <p className="font-semibold text-[14px]">Aycan</p>
                     </div>
 
                     <div className="flex items-center justify-center py-3.5 gap-3 bg-[#028643] w-full">
-                        <img src={navCart} alt={navCart} className="w-[45px]"/>
+                        <img src={navCart} alt={navCart} className="w-[45px]" />
                         <p className="font-semibold text-[16px] text-white">GBP 79.89</p>
                     </div>
                 </div>
 
                 <div className="flex items-center justify-end gap-2 my-3 w-full">
-                    <img src={navLocation} alt="location" className="w-[25px]"/>
+                    <img src={navLocation} alt="location" className="w-[25px]" />
                     <p className="font-normal text-[14px]">Lution Street, N4G-00....</p>
                 </div>
             </section>

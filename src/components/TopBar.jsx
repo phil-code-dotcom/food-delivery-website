@@ -11,7 +11,7 @@ export default function TopBar() {
                 <div className="flex items-center gap-3">
                     <img src={star} alt="star image" className="w-[25px] h-[25px]" />
 
-                    <p className="font-medium text-[15px]"> Get 5% Off your first order,<span className="font-bold text-[15px] underline decoration-solid text-[#FC8A06]">Promo: ORDER5</span></p>
+                    <p className="font-medium text-[15px]"> Get 5% Off your first order, <span className="font-bold text-[15px] underline decoration-solid text-[#FC8A06]">Promo: ORDER5</span></p>
                 </div>
 
                 {/* Top right hand location side */}
@@ -24,7 +24,7 @@ export default function TopBar() {
                         <p className="font-medium text-[14px] underline decoration-solid text-[#FC8A06]">Change Location</p>
                     </div>
 
-                    <div className="max-w-[378px]w-full rounded-bl-[12px] rounded-br-[12px] bg-[#028643] text-white flex items-center">
+                    <div className="max-w-[378px] w-full rounded-bl-[12px] rounded-br-[12px] bg-[#028643] text-white flex items-center">
 
                         <div className="py-2 px-6 border-r border-r-white">
                             <img src={shopping} alt="shopping cart" className="w-[43px]" />
