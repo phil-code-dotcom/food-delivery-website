@@ -6,7 +6,7 @@ import forwardArrow from "../assets/nav-Forward Button.svg";
 export default function TopBar() {
     return(
         <>
-            <section className="flex justify-between bg-[#FAFAFA] w-full max-h-[70px] h-full rounded-br-[12px] rounded-bl-[12px] px-10">
+            <section className="hidden lg:flex justify-between bg-[#FAFAFA] w-full max-h-[70px] h-full rounded-br-[12px] rounded-bl-[12px] px-10">
 
                 <div className="flex items-center gap-3">
                     <img src={star} alt="star image" className="w-[25px] h-[25px]" />
