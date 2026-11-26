@@ -5,6 +5,8 @@ export default function Button({ variant = "noBg", value, icon, ...rest }) {
         orangeBg: "py-2 px-6 rounded-full bg-brand text-white text-lg font-medium",
         wideOrange: "py-3 px-12 rounded-full bg-brand text-white text-lg font-medium",
         withPic: "p-3 flex items-center gap-1 bg-ink text-white font-medium text-lg rounded-full",
+        tab: "px-6 py-3 rounded-full text-sm text-ink",
+        tabActive: "px-6 py-3 rounded-full border border-brand text-brand text-sm"
     }
 
     return (
