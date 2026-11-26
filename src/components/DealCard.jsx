@@ -1,11 +1,11 @@
 
 export default function DealCard({ name, discount, image }) {
     return (
-        <article className="relative w-32 shrink-0 lg:w-auto">
+        <article className="relative w-32 shrink-0 md:w-auto">
             <img
                 src={image}
                 alt={name}
-                className="h-[120px] w-full rounded-xl object-cover lg:h-[325px]"
+                className="h-[120px] w-full rounded-xl object-cover md:h-[325px]"
             />
 
             <span className="absolute right-2 top-0 rounded-b-lg bg-ink px-3 py-2 text-sm font-semibold text-white lg:right-4 lg:px-5 lg:py-3 lg:text-[18px]">
