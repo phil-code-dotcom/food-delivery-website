@@ -1,7 +1,7 @@
 import Hero from "./components/Hero.jsx"
 import ExclusiveDeal from "./components/ExclusiveDeals.jsx"
 import OrderUk from "./components/OrderUk.jsx"
-
+import PopularRestaurants from "./components/PopularRestaurants.jsx"
 
 export default function App() {
     return (
@@ -11,6 +11,7 @@ export default function App() {
                     <Hero />
                     <ExclusiveDeal />
                     <OrderUk />
+                    <PopularRestaurants />
                 </div>
             </main>
         </>
