@@ -1,5 +1,7 @@
 import Hero from "./components/Hero.jsx"
 import ExclusiveDeal from "./components/ExclusiveDeals.jsx"
+import OrderUk from "./components/OrderUk.jsx"
+
 
 export default function App() {
     return (
@@ -8,6 +10,7 @@ export default function App() {
                 <div className="max-w-[1528px] mx-auto px-4">
                     <Hero />
                     <ExclusiveDeal />
+                    <OrderUk />
                 </div>
             </main>
         </>

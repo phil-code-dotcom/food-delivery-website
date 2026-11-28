@@ -21,8 +21,8 @@ export default function ExclusiveDeals() {
     return (
         <section className="md:px-3 py-8 lg:py-12">
             <div className="flex items-center justify-between gap-3">
-                <h2 className="text-base font-bold lg:text-2xl">
-                    Up to -40%{" "}
+                <h2 className="text-base font-bold lg:text-[32px]">
+                    Up to -40% 🎊
                     <span className="lg:hidden">Discount Offers</span>
                     <span className="hidden lg:inline">Order.uk exclusive deals</span>
                 </h2>
