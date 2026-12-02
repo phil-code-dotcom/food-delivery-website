@@ -3,6 +3,7 @@ import ExclusiveDeal from "./components/ExclusiveDeals.jsx"
 import OrderUk from "./components/OrderUk.jsx"
 import PopularRestaurants from "./components/PopularRestaurants.jsx"
 import PersonalizedOrder from "./components/PersonalizedOrder.jsx"
+import Partners from "./components/Partners.jsx"
 
 export default function App() {
     return (
@@ -14,6 +15,7 @@ export default function App() {
                     <OrderUk />
                     <PopularRestaurants />
                     <PersonalizedOrder />
+                    <Partners />
                 </div>
             </main>
         </>
