@@ -7,7 +7,11 @@ export default function Button({ variant = "noBg", value, icon, ...rest }) {
         withPic: "p-3 flex items-center gap-1 bg-ink text-white font-medium text-lg rounded-full",
         tab: "px-6 py-3 rounded-full text-sm text-ink",
         tabActive: "px-6 py-3 rounded-full border border-brand text-brand text-sm",
-        orangeSm: "rounded-full bg-brand px-5 md:px-13 py-1 md:py-4 text-[11px] md:text-[18px] font-medium text-white"
+        orangeSm: "rounded-full bg-brand px-5 md:px-13 py-1 md:py-4 text-[11px] md:text-[18px] font-medium text-white",
+        faq: "text-center text-[18px] font-bold text-black lg:text-white max-w-[352px]",
+        faqActive: "rounded-full bg-[#FC8A06] px-8 py-3 text-center text-[18px] font-bold text-black",
+        faqTab: "px-6 py-3 rounded-full text-[16px] text-black",
+        faqTabActive: "px-6 py-3 rounded-full border border-brand text-black text-[16px] font-bold",
     }
 
     return (
