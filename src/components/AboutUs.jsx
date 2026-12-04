@@ -24,7 +24,7 @@ const faqs = [
     { id: 5, question: "Is Order.UK available in my area?", steps: [], answer: "" },
 ]
 
-export default function AboutUs() {
+export default function AboutUs( {theme="default"} ) {
     const [activeTab, setActiveTab] = useState("Frequent Questions")
     const [activeFaq, setActiveFaq] = useState(1)
 
@@ -47,14 +47,16 @@ export default function AboutUs() {
                 </div>
             </div>
 
-            <div className="mt-8 flex flex-col lg:mt-10 lg:grid lg:grid-cols-[1fr_1.7fr] lg:rounded-xl lg:bg-ink lg:pt-7 lg:pl-5">
+            <div className={`mt-8 flex flex-col lg:mt-10 lg:grid lg:grid-cols-[1fr_1.7fr] lg:rounded-xl ${theme === "default" ? "lg:bg-ink" : "bg-white" }  lg:pt-7 lg:pl-5`}>
                 <div className="flex flex-col items-center gap-6 lg:gap-8 lg:border-r lg:border-white/10 lg:px-10 lg:py-12">
                     {faqs.map((faq) => (
                         <Button
                             key={faq.id}
                             variant={faq.id === activeFaq ? "faqActive" : "faq"}
+                            theme={theme === "default" ? "default" : "light"}
                             value={faq.question}
                             onClick={() => setActiveFaq(faq.id)}
+                        
                         />
                     ))}
                 </div>
@@ -73,7 +75,7 @@ export default function AboutUs() {
                         </div>
                     )}
 
-                    <p className="mt-7 max-w-[500px] text-center text-[16px] text-white">
+                    <p className={`mt-7 max-w-[500px] text-center text-[16px] ${theme === "default" ? "text-white" : "text-[#03081F]"}`}>
                         {current.answer}
                     </p>
                 </div>
