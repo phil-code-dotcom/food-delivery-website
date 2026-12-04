@@ -6,7 +6,7 @@ import food4 from "../assets/order-uk-4.svg"
 import food5 from "../assets/order-uk-5.svg"
 import food6 from "../assets/order-uk-6.svg"
 
-export default function OrderUk() {
+export default function OrderUk( {theme="default"} ) {
 
     const orderUkItems = [
         {image: food1, heading: "Burgers & Fast food", text: "21 Restaurants"},
@@ -27,7 +27,7 @@ export default function OrderUk() {
 
                 <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 md:pb-9">
                     {orderUkItems.map((item) => (
-                        <OrderUkCard key={item.heading} image={item.image} heading={item.heading} text={item.text} />
+                        <OrderUkCard key={item.heading} image={item.image} heading={item.heading} text={item.text} theme={theme === "default" ? "default" : "light"} />
                     ))}
                 </div>
             </section>
