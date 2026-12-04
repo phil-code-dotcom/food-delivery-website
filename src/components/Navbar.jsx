@@ -6,7 +6,7 @@ import profileIcon from "../assets/nav-profile-pic.svg";
 import navCart from "../assets/nav-cart-mobile.svg";
 import navLocation from "../assets/nav-location.svg";
 
-export default function NavBar() {
+export default function NavBar({ theme = "default" }) {
     const links = ["Browse Menu", "Special Offers", "Restaurants", "Track Order"]
     return (
         <>
@@ -40,10 +40,20 @@ export default function NavBar() {
 
                 <div className="flex -mx-4">
 
-                    <div className="flex items-center justify-center py-3.5 gap-3 bg-[#FC8A06] w-full">
-                        <img src={profileIcon} alt={profileIcon} className="w-[44px] rounded-full" />
-                        <p className="font-semibold text-[14px]">Aycan</p>
-                    </div>
+                    {theme === "default" ? (
+                        <div className="flex items-center justify-center py-3.5 gap-3 bg-[#FC8A06] w-full">
+                            <img src={profileIcon} alt={profileIcon} className="w-[44px] rounded-full" />
+                            <p className="font-semibold text-[14px]">Aycan</p>
+                        </div>
+                    ) : (
+                        <div className="flex items-center justify-center py-3.5 gap-3 bg-[#E9E9E9] w-full">
+                            <img src={profileIcon} alt={profileIcon} className="w-[44px] rounded-full" />
+                            <div className="flex flex-col gap-0">
+                                <p className="font-semibold text-[14px] text-[#FC8A06]">Aycan</p>
+                                <p className="font-normal text-[13px] text-[#03081F] underline">My Account</p>
+                            </div>
+                        </div>
+                    )}
 
                     <div className="flex items-center justify-center py-3.5 gap-3 bg-[#028643] w-full">
                         <img src={navCart} alt={navCart} className="w-[45px]" />

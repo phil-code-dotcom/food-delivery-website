@@ -1,5 +1,3 @@
-import TopBar from "./TopBar.jsx";
-import NavBar from "./Navbar.jsx";
 import NotificationCard from "./NotificationCard.jsx";
 import Button from "./Button.jsx";
 import woman from "../assets/woman-with-burger.svg";
@@ -15,9 +13,6 @@ const notifications = [
 export default function Hero() {
     return (
         <>
-            <TopBar />
-            <NavBar />
-
             <section className="relative overflow-hidden rounded-2xl bg-ink">
                 <div className="hidden md:block absolute bottom-0 right-0 h-[90%] w-[55%] rounded-tl-[700px] bg-brand" />
                 <img src={ghost} alt="" className="hidden xl:flex absolute bottom-0 left-[18%] h-[85%]" />
@@ -71,53 +66,3 @@ export default function Hero() {
         </>
     )
 }
-
-
-// export default function Hero() {
-//     return (
-//         <section className="relative overflow-hidden rounded-2xl bg-ink">
-//             <div className="absolute bottom-0 right-0 h-[90%] w-[55%] rounded-tl-[400px] bg-brand" />
-//             <img src={ghost} alt="" className="absolute bottom-0 left-[36%] h-[85%] opacity-20" />
-//             <img src={woman} alt="Smiling woman holding a slice of pizza" className="absolute bottom-0 left-[44%] h-[95%]" />
-
-//             <div className="relative grid min-h-[600px] grid-cols-2 items-center px-16 py-12">
-//                 <div>
-//                     <p className="text-white">Order Restaurant food, takeaway and groceries.</p>
-//                     <h1 className="mt-4 text-5xl font-semibold leading-tight text-white">
-//                         Feast Your Senses,
-//                         <span className="block text-brand">Fast and Fresh</span>
-//                     </h1>
-
-//                     <form className="mt-12" onSubmit={(e) => e.preventDefault()}>
-//                         <label htmlFor="postcode" className="text-sm text-white">
-//                             Enter a postcode to see what we deliver
-//                         </label>
-//                         <div className="relative mt-2 max-w-[460px]">
-//                             <input
-//                                 id="postcode"
-//                                 type="text"
-//                                 placeholder="e.g. EC4R 3TE"
-//                                 className="h-[52px] w-full rounded-full bg-white px-6 outline-none"
-//                             />
-//                             <div className="absolute right-1 top-1/2 -translate-y-1/2">
-//                                 <Button variant="orangeBg" value="Search" type="submit" />
-//                             </div>
-//                         </div>
-//                     </form>
-//                 </div>
-
-//                 <div className="flex flex-col items-start gap-10 justify-self-end">
-//                     {notifications.map(({ step, title, message, offset }) => (
-//                         <NotificationCard
-//                             key={step}
-//                             step={step}
-//                             title={title}
-//                             message={message}
-//                             className={offset}
-//                         />
-//                     ))}
-//                 </div>
-//             </div>
-//         </section>
-//     )
-// }
