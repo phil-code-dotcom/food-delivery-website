@@ -1,0 +1,25 @@
+import TopBar from "../components/TopBar.jsx";
+import NavBar from "../components/Navbar.jsx";
+import RestaurantBanner from "../components/RestaurantBanner.jsx"
+import food from "../assets/restaurant-food.svg"
+
+const restaurant = {
+    name: "McDonald's East London",
+    tagline: "I'm lovin' it!",
+    minOrder: 12,
+    delivery: "20-25 Minutes",
+    rating: 3.4,
+    reviews: 1360,
+    openUntil: "3:00 AM",
+    image: food,
+}
+
+export default function RestaurantDetail() {
+    return (
+        <>
+            <TopBar />
+            <NavBar />
+            <RestaurantBanner restaurant={restaurant} />
+        </>
+    )
+}

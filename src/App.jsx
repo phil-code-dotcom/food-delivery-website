@@ -1,6 +1,9 @@
 import Home from "./pages/Home.jsx"
 import HomeLight from "./pages/HomeLight.jsx"
+import RestarantDetail from "./pages/RestaurantDetail.jsx"
+
 import Footer from "./components/Footer.jsx"
+import RestaurantDetail from "./pages/RestaurantDetail.jsx"
 
 export default function App() {
     return (
@@ -10,7 +13,9 @@ export default function App() {
                     
                     {/* <Home /> */}
 
-                    <HomeLight />
+                    {/* <HomeLight /> */}
+
+                    <RestaurantDetail />
 
                 </div>
                 <Footer />
