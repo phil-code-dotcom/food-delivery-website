@@ -1,6 +1,7 @@
 import TopBar from "../components/TopBar.jsx";
 import NavBar from "../components/Navbar.jsx";
 import RestaurantBanner from "../components/RestaurantBanner.jsx"
+import RestaurantBannerMobile from "../components/RestaurantBannerMobile.jsx"
 import food from "../assets/restaurant-food.svg"
 
 const restaurant = {
@@ -19,7 +20,14 @@ export default function RestaurantDetail() {
         <>
             <TopBar />
             <NavBar />
-            <RestaurantBanner restaurant={restaurant} />
+
+            <div className="hidden lg:block">
+                <RestaurantBanner restaurant={restaurant} />
+            </div>
+            
+            <div className="lg:hidden">
+                <RestaurantBannerMobile restaurant={restaurant} />
+            </div>
         </>
     )
 }
