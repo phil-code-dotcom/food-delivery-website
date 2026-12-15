@@ -4,9 +4,12 @@ import PizzaCard from "./PizzaCard.jsx"
 import { pizzas } from "../data/menu.js"
 import forwardArrow from "../assets/forward-arr.svg"
 import utensils from "../assets/utensils.svg"
+import OfferCard from "./OfferCard.jsx"
+import { offers } from "../data/offers.js"
 
 const categories = ["Pizzas"]
 const sortOptions = ["Pricing", "Name"]
+const offer = offers[0]
 
 function Dropdown({ value, onChange, options, prefix = "", bordered = false }) {
     return (
@@ -93,6 +96,15 @@ export default function MenuMobile({ restaurantName }) {
                         favourite={pizza.favourite}
                     />
                 ))}
+            </div>
+
+            <div className="mx-3 mt-6">
+                <OfferCard
+                    label="Special Offer"
+                    title={offer.title}
+                    discount={offer.discount}
+                    image={offer.image}
+                />
             </div>
         </section>
     )

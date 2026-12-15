@@ -2,19 +2,11 @@ import { useState } from "react"
 import { Search } from "lucide-react"
 import Button from "./Button.jsx"
 import OfferCard from "./OfferCard.jsx"
-import firstOrder from "../assets/offer-first-order.svg"
-import vegan from "../assets/offer-vegan.svg"
-import iceCream from "../assets/offer-ice-cream.svg"
+import { offers } from "../data/offers.js"
 
 const categories = [
     "Offers", "Burgers", "Fries", "Snacks", "Salads", "Cold drinks",
     "Happy Meal®", "Desserts", "Hot drinks", "Sauces", "Orbit®",
-]
-
-const offers = [
-    { id: 1, title: "First Order Discount", discount: 20, image: firstOrder },
-    { id: 2, title: "Vegan Discount", discount: 20, image: vegan },
-    { id: 3, title: "Free Ice Cream Offer", discount: 100, image: iceCream },
 ]
 
 export default function RestaurantOffers({ restaurantName }) {
@@ -64,7 +56,7 @@ export default function RestaurantOffers({ restaurantName }) {
                         {visibleOffers.map((offer) => (
                             <OfferCard
                                 key={offer.id}
-                                restaurant={restaurantName}
+                                label={restaurantName}
                                 title={offer.title}
                                 discount={offer.discount}
                                 image={offer.image}
