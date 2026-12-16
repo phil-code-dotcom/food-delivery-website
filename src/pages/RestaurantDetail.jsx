@@ -9,6 +9,7 @@ import MenuSection from "../components/MenuSection.jsx"
 import { burgers } from "../data/burgers.js"
 import { fries } from "../data/fries.js"
 import { coldDrinks } from "../data/coldDrinks.js"
+import RestaurantInfo from "../components/RestaurantInfo.jsx"
 
 const restaurant = {
     name: "McDonald's East London",
@@ -54,6 +55,8 @@ export default function RestaurantDetail() {
             <div className="hidden lg:block">
                 <MenuSection title="Cold Drinks" items={coldDrinks} />
             </div>
+
+            <RestaurantInfo />
         </>
     )
 }
