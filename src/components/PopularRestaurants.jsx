@@ -6,7 +6,7 @@ import restaurant4 from "../assets/popular-res-4.svg"
 import restaurant5 from "../assets/popular-res-5.svg"
 import restaurant6 from "../assets/popular-res-6.svg"
 
-export default function PopularRestaurants() {
+export default function PopularRestaurants( {heading="Popular Restaurants"} ) {
     const restaurantItems = [
         { image: restaurant1, text: "McDonald's London" },
         { image: restaurant2, text: "Papa Johns" },
@@ -17,10 +17,10 @@ export default function PopularRestaurants() {
     ]
     return (
         <>
-            <section className="max-md:py-8 max-md:-mx-4 max-md:px-4">
+            <section className={`${heading==="Popular Restaurants" ? "max-md:py-8" : "max-md:pt-8"} max-md:-mx-4 max-md:px-4`}>
 
                 <h2 className="font-bold text-[16px] md:text-[32px] md:pb-9 pb-5">
-                    Popular Restaurants
+                    {heading}
                 </h2>
 
                 <div className="grid grid-cols-6 gap-33 md:gap-4 md:pb-9 overflow-x-auto">

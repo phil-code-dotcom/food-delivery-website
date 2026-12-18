@@ -14,10 +14,10 @@ function Stars({ rating }) {
     )
 }
 
-export default function RatingCard({ rating, reviews, className = "" }) {
+export default function RatingCard({ rating, reviews, centered = false, className = "" }) {
     return (
-        <div className={`rounded-lg bg-white px-3 py-3 shadow-lg ${className}`}>
-            <p className="text-5xl font-medium text-ink">{rating}</p>
+        <div className={`rounded-lg bg-white px-3 py-3 shadow-lg ${className} ${centered ? "flex flex-col items-center" : ""}`}>
+            <p className={`font-medium text-ink ${centered ? "text-5xl" : "text-2xl lg:text-5xl"}`}>{rating}</p>
             <Stars rating={rating} />
             <p className="mt-1 text-xs text-neutral-500">{reviews.toLocaleString("en-GB")} reviews</p>
         </div>

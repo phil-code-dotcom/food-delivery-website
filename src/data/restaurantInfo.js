@@ -17,3 +17,9 @@ export const contact = {
     phone: "+934443-43",
     website: "http://mcdonalds.uk/",
 }
+
+export const branch = {
+    name: "McDonald's",
+    area: "South London",
+    address: "Tooley St, London Bridge, London SE1 2TF, United Kingdom",
+}

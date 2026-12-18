@@ -10,6 +10,10 @@ import { burgers } from "../data/burgers.js"
 import { fries } from "../data/fries.js"
 import { coldDrinks } from "../data/coldDrinks.js"
 import RestaurantInfo from "../components/RestaurantInfo.jsx"
+import RestaurantMap from "../components/RestaurantMap.jsx"
+import Reviews from "../components/Reviews.jsx"
+import ReviewsMobile from "../components/ReviewsMobile.jsx"
+import PopularRestaurants from "../components/PopularRestaurants.jsx"
 
 const restaurant = {
     name: "McDonald's East London",
@@ -57,6 +61,18 @@ export default function RestaurantDetail() {
             </div>
 
             <RestaurantInfo />
+
+            <RestaurantMap />
+
+            <div className="hidden lg:block">
+                <Reviews rating={restaurant.rating} total={restaurant.reviews} />
+            </div>
+
+            <div className="lg:hidden">
+                <ReviewsMobile rating={restaurant.rating} total={restaurant.reviews} />
+            </div>
+
+            <PopularRestaurants heading="Similar Restaurants"/>
         </>
     )
 }
