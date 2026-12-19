@@ -13,7 +13,7 @@ export default function Button({ variant = "noBg", value, icon, theme = "default
         faqTab: "px-6 py-3 rounded-full text-[16px] text-black",
         faqTabActive: "px-6 py-3 rounded-full border border-brand text-black text-[16px] font-bold",
         orangeSmFooter: "rounded-full bg-brand px-5 md:px-13 py-1 md:py-4 md:text-[18px] font-medium text-white h-full min-h-[59px] min-w-[171px]",
-        cat: "px-2 py-1 text-[21px] font-bold text-white",
+        cat: `px-2 py-1 text-[21px] font-bold ${theme==="default" ? "text-white" : "text-black"}`,
         catActive: "rounded-full bg-ink px-5 py-1 text-[21px] font-bold text-white"
     }
 

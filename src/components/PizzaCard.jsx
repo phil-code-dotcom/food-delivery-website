@@ -2,7 +2,7 @@ import { useState } from "react"
 import { FaPepperHot } from "react-icons/fa"
 import heart from "../assets/heart.svg"
 
-export default function PizzaCard({ name, spice, description, image, sizes, favourite = false }) {
+export default function PizzaCard({ name, spice, description, image, sizes, favourite = false, onAdd }) {
     const [selected, setSelected] = useState(sizes[0].label)
 
     return (
@@ -38,12 +38,14 @@ export default function PizzaCard({ name, spice, description, image, sizes, favo
                         <button
                             key={label}
                             type="button"
-                            onClick={() => setSelected(label)}
-                            className={`flex items-center gap-4 rounded-sm border px-3 py-2 text-sm font-bold min-w-[180px] ${
-                                active
+                            onClick={() => {
+                                setSelected(label)
+                                onAdd?.({ label, price })
+                            }}
+                            className={`flex items-center gap-4 rounded-sm border px-3 py-2 text-sm font-bold min-w-[180px] ${active
                                     ? "border-[#03081F] bg-[#03081F] text-white"
                                     : "border-neutral-300 bg-white text-black"
-                            }`}
+                                }`}
                         >
                             {label}
                             <span className="rounded-sm bg-[#028643] px-3 py-1.5 text-white">

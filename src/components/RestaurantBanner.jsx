@@ -1,7 +1,16 @@
 import { Receipt, Bike, Clock } from "lucide-react"
 import RatingCard from "./RatingCard.jsx"
 
-export default function RestaurantBanner({ restaurant }) {
+const themeBgClasses = {
+  default: "bg-ink",
+  light: "bg-white",
+  ash: "bg-slate-200"
+};
+
+export default function RestaurantBanner({ restaurant, theme="default", girlImage }) {
+
+    const bgClass = themeBgClasses[theme] || "bg-white";
+
     const { name, tagline, minOrder, delivery, rating, reviews, openUntil, image } = restaurant
 
     const pills = [
@@ -11,20 +20,20 @@ export default function RestaurantBanner({ restaurant }) {
 
     return (
         <section className="relative mb-12 mt-6">
-            <div className="absolute inset-0 overflow-hidden rounded-2xl bg-ink">
+            <div className={`absolute inset-0 overflow-hidden rounded-2xl ${bgClass} `}>
                 <img src={image} alt="" className="h-full w-full scale-110 object-cover opacity-15 blur-md" />
             </div>
 
             <div className="relative grid min-h-[477px] items-center gap-8 px-16 py-12 lg:grid-cols-2">
                 <div>
-                    <p className="text-white text-[20px]">{tagline}</p>
-                    <h1 className="mt-2 text-[54px] font-semibold text-white">{name}</h1>
+                    <p className={`${theme==="default" ? "text-white" : "text-[#03081F]"} text-[20px]`}>{tagline}</p>
+                    <h1 className={`mt-2 text-[54px] font-semibold ${theme==="default" ? "text-white" : "text-[#03081F]"}`}>{name}</h1>
 
                     <div className="mt-6 flex flex-wrap gap-4">
                         {pills.map(({ id, icon: Icon, text }) => (
                             <span
                                 key={id}
-                                className="flex items-center gap-2 rounded-full border border-white/70 px-6 py-4 text-sm font-medium text-white"
+                                className={`flex items-center gap-2 rounded-full border ${theme==="default" ? "border-white/70" : "bg-[#03081F]"}  px-6 py-4 text-sm font-medium text-white`}
                             >
                                 <Icon size={20} />
                                 {text}
@@ -35,7 +44,7 @@ export default function RestaurantBanner({ restaurant }) {
 
                 <div className="relative justify-self-end">
                     <img
-                        src={image}
+                        src={theme==="ash" ? girlImage : image}
                         alt={name}
                         className="aspect-[16/10] w-full max-w-[580px] rounded-xl object-cover shadow-xl"
                     />

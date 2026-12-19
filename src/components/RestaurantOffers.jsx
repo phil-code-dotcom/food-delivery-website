@@ -9,7 +9,7 @@ const categories = [
     "Happy Meal®", "Desserts", "Hot drinks", "Sauces", "Orbit®",
 ]
 
-export default function RestaurantOffers({ restaurantName }) {
+export default function RestaurantOffers({ restaurantName, theme }) {
     const [activeCategory, setActiveCategory] = useState("Offers")
     const [query, setQuery] = useState("")
 
@@ -35,7 +35,7 @@ export default function RestaurantOffers({ restaurantName }) {
                 </div>
             </div>
 
-            <div className="mt-8 bg-[#FC8A06] -mx-20">
+            <div className={`mt-8 ${!theme ? "bg-[#FC8A06]" : "bg-[#F3F3F3] "} -mx-20`}>
                 <div className="mx-auto flex w-full max-w-[1528px] items-center justify-center gap-4 overflow-x-auto py-4">
                     {categories.map((category) => (
                         <Button
@@ -43,6 +43,7 @@ export default function RestaurantOffers({ restaurantName }) {
                             variant={category === activeCategory ? "catActive" : "cat"}
                             value={category}
                             onClick={() => setActiveCategory(category)}
+                            theme={theme}
                         />
                     ))}
                 </div>
