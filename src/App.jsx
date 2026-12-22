@@ -1,3 +1,4 @@
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom"
 import Home from "./pages/Home.jsx"
 import HomeLight from "./pages/HomeLight.jsx"
 
@@ -9,7 +10,8 @@ import Ordering from "./pages/Ordering.jsx"
 export default function App() {
     return (
         <>
-            <main className="max-w-[1728px] mx-auto">
+            <BrowserRouter>
+                <main className="max-w-[1728px] mx-auto">
                 <div className="max-w-[1528px] mx-auto px-4 lg:px-20">
                     
                     {/* <Home /> */}
@@ -20,12 +22,19 @@ export default function App() {
 
                     {/* <RestaurantDetailLight /> */}
 
-                    <Ordering />
+                    {/* <Ordering /> */}
+
+                    <Routes>
+                        <Route path="/" element={<Home />}/>
+                        <Route path="/restaurant" element={<RestaurantDetail />}/>
+                        <Route path="/order" element={<Ordering />}/>
+                    </Routes>
 
                 </div>
                 <Footer />
             </main>
 
+            </BrowserRouter>
         </>
     )
 }
