@@ -28,6 +28,8 @@ export default function App() {
                         <Route path="/" element={<Home />}/>
                         <Route path="/restaurant" element={<RestaurantDetail />}/>
                         <Route path="/order" element={<Ordering />}/>
+                        <Route path="/menu" element={<Home />}/>
+                        <Route path="/offer" element={<Home />}/>
                     </Routes>
 
                 </div>
